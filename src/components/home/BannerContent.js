@@ -8,11 +8,12 @@ function BannerContent() {
     height: 887,
     sizes: "100vw",
   });
+
   const { props: mobile } = getImageProps({
-    src: "/images/MobileBanner.png",
+    src: "/images/BannerMobile.png",
     alt: "",
-    width: 1024,
-    height: 1536,
+    width: 1101,
+    height: 1376,
     sizes: "100vw",
   });
 
@@ -26,15 +27,15 @@ function BannerContent() {
         />
 
         <img
-          {...mobile}
           alt=""
-          className="absolute inset-0 w-full h-full object-cover mdd:object-top"
+          {...mobile}
+          className="absolute inset-0 h-full w-full object-cover object-top"
           loading="eager"
           fetchPriority="high"
         />
       </picture>
 
-      <div className="absolute inset-0 bg-linear-to-b from-transparent via-background/50 to-background from-20% via-44% to-100% md:via-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-linear-to-b from-transparent via-black/60 to-background from-20% via-55% to-100% md:via-transparent md:via-44% pointer-events-none" />
     </div>
   );
 }
