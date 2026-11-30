@@ -44,7 +44,7 @@ const quickAccessItems = [
 function QuickAccess() {
   return (
     <Container className="relative z-20 -mt-8 lg:-mt-20">
-      <div className="bg-background rounded-xl grid grid-cols-2 lg:grid-cols-4 gap-3  lg:gap-4">
+      <div className="bg-background p-2 rounded-xl grid grid-cols-2 lg:grid-cols-4 gap-3  lg:gap-4">
         {quickAccessItems.map((item) => (
           <QuickAccessCard key={item.id} item={item} />
         ))}
