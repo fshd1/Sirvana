@@ -18,7 +18,7 @@ function HeroContent() {
         ایرانی، همه در یکجا
       </p>
 
-      <div className="flex w-full max-w-xs flex-col gap-2 md:w-auto md:max-w-none md:flex-row md:gap-3">
+      <div className="flex w-full max-w-xs flex-col gap-2 lg:w-auto lg:max-w-full lg:flex-row lg:flex-wrap lg:gap-3">
         <Link
           href="/"
           className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-primary px-6 font-medium text-white transition-colors hover:bg-primary-hover md:h-12"

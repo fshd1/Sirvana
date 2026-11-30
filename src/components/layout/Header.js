@@ -4,13 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { HiOutlineMenu } from "react-icons/hi";
-import {
-  LuHouse,
-  LuMegaphone,
-  LuNewspaper,
-  LuTrophy,
-  LuUsers,
-} from "react-icons/lu";
+import { LuHouse, LuNewspaper, LuTrophy, LuUsers } from "react-icons/lu";
 
 import { useSession } from "next-auth/react";
 import AuthButtons from "../ui/AuthButtons";
@@ -22,9 +16,8 @@ import MobileDrawer from "./MobileDrawer";
 const navLinks = [
   { title: "خانه", href: "/", icon: LuHouse },
   { title: "بازیکنان", href: "/players", icon: LuUsers },
-  { title: "آگهی‌ها", href: "/posts", icon: LuMegaphone },
-  { title: "مسابقات", href: "/news", icon: LuTrophy },
-  { title: "اخبار", href: "/Tornouments", icon: LuNewspaper },
+  { title: "مسابقات", href: "/tournaments", icon: LuTrophy },
+  { title: "اخبار", href: "/news", icon: LuNewspaper },
 ];
 
 export default function Header() {

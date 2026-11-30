@@ -43,16 +43,17 @@ function QuickAccessCard({ item }) {
   return (
     <Link
       href={href}
-      className={`flex items-center gap-2 rounded-xl border p-3 md:gap-3 lg:p-4 transition-colors duration-300 ${styles.background} ${styles.border} ${styles.hover} ${styles.shadow}`}
+      className={`flex min-w-0 items-center gap-2 rounded-xl border p-3 md:gap-3 lg:p-4 transition-colors duration-300 ${styles.background} ${styles.border} ${styles.hover} ${styles.shadow}`}
     >
-      <div className="flex items-center justify-center size-10 lg:size-14 shrink-0 rounded-xl">
-        <Icon className={`size-10 lg:size-14 ${styles.icon}`} />
+      <div className="flex items-center justify-center size-8 sm:size-10 xl:size-14 shrink-0 rounded-xl">
+        <Icon className={`size-full ${styles.icon}`} />
       </div>
       <div>
-        <h2 className="text-sm lg:text-lg font-bold text-foreground">
+        <h2 className="text-sm xl:text-lg font-bold text-foreground">
           {title}
         </h2>
-        <p className="text-xs lg:text-sm text-muted leading-relaxed">
+
+        <p className="text-xs xl:text-sm text-muted leading-relaxed">
           {description}
         </p>
       </div>

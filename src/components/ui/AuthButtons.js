@@ -65,7 +65,7 @@ export default function AuthButtons() {
 
         <div
           inert={!isOpen}
-          className={`absolute top-full left-0 lg:right-0 w-56 mt-2 bg-surface border border-border rounded-xl shadow-xl z-50 overflow-hidden transition-all duration-200 ease-out origin-top-left motion-reduce:transition-none ${isOpen ? "opacity-100 scale-100 translate-y-0 pointer-events-auto" : "opacity-0 scale-95 -translate-y-2 pointer-events-none"}`}
+          className={`absolute top-full left-0 w-56 mt-2 bg-surface border border-border rounded-xl shadow-xl z-50 overflow-hidden transition-all duration-200 ease-out origin-top-left motion-reduce:transition-none ${isOpen ? "opacity-100 scale-100 translate-y-0 pointer-events-auto" : "opacity-0 scale-95 -translate-y-2 pointer-events-none"}`}
         >
           <Link
             href="/profile"
