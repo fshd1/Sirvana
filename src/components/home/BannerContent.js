@@ -29,7 +29,7 @@ function BannerContent() {
         <img
           alt=""
           {...mobile}
-          className="absolute inset-0 h-full w-full object-cover object-top"
+          className="absolute inset-0 h-full w-full object-cover "
           loading="eager"
           fetchPriority="high"
         />

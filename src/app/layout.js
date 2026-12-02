@@ -1,8 +1,6 @@
 import localFont from "next/font/local";
 import "./globals.css";
 
-import Footer from "../components/layout/footer/Footer";
-import Header from "../components/layout/Header";
 import AuthProvider from "../components/providers/AuthProvider";
 import ThemeProvider from "../components/providers/ThemeProvider";
 
@@ -41,11 +39,7 @@ export default function RootLayout({ children }) {
         <ThemeProvider>
           <AuthProvider>
             <div className="flex min-h-dvh flex-col">
-              <Header />
-
               <main className="flex-1">{children}</main>
-
-              <Footer />
             </div>
           </AuthProvider>
         </ThemeProvider>
