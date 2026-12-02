@@ -1,5 +1,13 @@
-import { auth } from "../../../auth";
 import { redirect } from "next/navigation";
+import { auth } from "../../../../auth";
+
+import ProfileContent from "../../../components/profile/ProfileContent";
+import { mockProfile } from "../../../data/mockProfile";
+
+export const metadata = {
+  title: "پروفایل من | سیروانا",
+  description: "مشاهده و مدیریت پروفایل بازیکن در سیروانا",
+};
 
 async function ProfilePage() {
   const session = await auth();
@@ -8,7 +16,7 @@ async function ProfilePage() {
     redirect("/login");
   }
   const email = session.user.email;
-  return <div>{email} خوش آمدید</div>;
+  return <ProfileContent initialProfile={mockProfile} />;
 }
 
 export default ProfilePage;
