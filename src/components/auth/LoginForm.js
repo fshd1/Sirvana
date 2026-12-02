@@ -61,6 +61,16 @@ function LoginForm() {
         }
       />
 
+      <div className="flex justify-end">
+        <Link
+          href="/forgot-password"
+          className="text-sm font-medium text-primary
+    hover:text-primary-hover transition-colors"
+        >
+          فراموشی رمز عبور؟
+        </Link>
+      </div>
+
       <button
         type="submit"
         className="flex h-12 w-full items-center justify-center
