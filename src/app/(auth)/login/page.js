@@ -1,7 +1,16 @@
+import { redirect } from "next/navigation";
+import { auth } from "../../../../auth";
+
 import AuthCard from "../../../components/auth/AuthCard";
 import LoginForm from "../../../components/auth/LoginForm";
 
-function Login() {
+async function Login() {
+  const session = await auth();
+
+  if (session?.user?.id) {
+    redirect("/profile");
+  }
+
   return (
     <AuthCard
       title="ورود به حساب کاربری"

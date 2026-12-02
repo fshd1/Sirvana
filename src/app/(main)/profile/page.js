@@ -12,11 +12,20 @@ export const metadata = {
 async function ProfilePage() {
   const session = await auth();
 
-  if (!session) {
+  if (!session?.user?.id) {
     redirect("/login");
   }
-  const email = session.user.email;
-  return <ProfileContent initialProfile={mockProfile} />;
+
+  const profile = {
+    ...mockProfile,
+    id: session.user.id,
+    username:
+      session.user.name ||
+      session.user.email?.split("@")[0] ||
+      "بازیکن سیروانا",
+  };
+
+  return <ProfileContent initialProfile={profile} />;
 }
 
 export default ProfilePage;
