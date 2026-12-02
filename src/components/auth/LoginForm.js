@@ -58,7 +58,7 @@ function LoginForm() {
         return;
       }
 
-      router.replace("/profile");
+      router.replace("/");
       router.refresh();
     } catch {
       setError("خطایی رخ داده است. دوباره تلاش کنید.");
