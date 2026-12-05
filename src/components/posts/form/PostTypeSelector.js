@@ -19,7 +19,7 @@ const postTypes = [
   },
 ];
 
-function PostTypeSelector({ value, onChange }) {
+function PostTypeSelector({ value, onChange, disabled = false }) {
   return (
     <ProfilePanel title="نوع آگهی" icon={LuUsers}>
       <div className="grid gap-3 sm:grid-cols-2">
@@ -31,11 +31,12 @@ function PostTypeSelector({ value, onChange }) {
             <button
               key={type.value}
               type="button"
+              disabled={disabled}
               aria-pressed={isActive}
               onClick={() => onChange(type.value)}
               className={`relative flex min-w-0 flex-col
               items-start gap-4 rounded-2xl border
-              p-5 text-start transition-colors ${
+              p-5 text-start transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
                 isActive
                   ? "border-primary bg-primary/5"
                   : "border-border bg-surface-elevated/30 hover:border-primary/40"
@@ -43,7 +44,7 @@ function PostTypeSelector({ value, onChange }) {
             >
               {isActive && (
                 <span
-                  className="absolute end-3 top-3
+                  className="absolute inset-e-3 top-3
                 flex size-6 items-center justify-center
                 rounded-full bg-primary
                 text-primary-foreground"
@@ -81,6 +82,12 @@ function PostTypeSelector({ value, onChange }) {
           );
         })}
       </div>
+
+      {disabled && (
+        <p className="mt-4 text-xs leading-7 text-muted">
+          نوع آگهی پس از انتشار قابل تغییر نیست.
+        </p>
+      )}
 
       {value === "lfp" && (
         <div

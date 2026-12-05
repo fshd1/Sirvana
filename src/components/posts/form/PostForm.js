@@ -25,6 +25,7 @@ function PostForm({
   author,
   initialValues = DEFAULT_POST_FORM,
   mode = "create",
+  backHref = "/posts",
 }) {
   const [form, setForm] = useState(() => ({
     ...DEFAULT_POST_FORM,
@@ -102,7 +103,7 @@ function PostForm({
         </div>
 
         <Link
-          href="/posts"
+          href={backHref}
           className="flex w-fit items-center gap-2
           text-sm text-muted hover:text-primary"
         >
@@ -120,6 +121,7 @@ function PostForm({
         <div className="flex min-w-0 flex-col gap-5">
           <PostTypeSelector
             value={form.type}
+            disabled={isEdit}
             onChange={(value) => updateField("type", value)}
           />
 
@@ -195,7 +197,7 @@ function PostForm({
       sm:items-center sm:justify-end"
       >
         <Link
-          href="/posts"
+          href={backHref}
           className="flex h-12 items-center
           justify-center rounded-xl border
           border-border px-6 text-sm
