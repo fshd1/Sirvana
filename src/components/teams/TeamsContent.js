@@ -116,7 +116,7 @@ function TeamsContent({ teams }) {
 
       <div className="flex min-w-0 flex-col gap-3 rounded-2xl border border-border bg-surface p-4 lg:flex-row">
         <div className="relative min-w-0 flex-1">
-          <LuSearch className="pointer-events-none absolute start-4 top-1/2 size-5 -translate-y-1/2 text-muted" />
+          <LuSearch className="pointer-events-none absolute inset-s-4 top-1/2 size-5 -translate-y-1/2 text-muted" />
 
           <input
             type="search"
