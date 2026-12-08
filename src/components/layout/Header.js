@@ -7,6 +7,7 @@ import { HiOutlineMenu } from "react-icons/hi";
 import { LuHouse, LuNewspaper, LuTrophy, LuUsers } from "react-icons/lu";
 
 import { useSession } from "next-auth/react";
+import { TiGroupOutline } from "react-icons/ti";
 import AuthButtons from "../ui/AuthButtons";
 import Container from "../ui/Container";
 import ThemeToggle from "../ui/ThemeToggle";
@@ -16,6 +17,7 @@ import MobileDrawer from "./MobileDrawer";
 const navLinks = [
   { title: "خانه", href: "/", icon: LuHouse },
   { title: "بازیکنان", href: "/players", icon: LuUsers },
+  { title: "تیم ها", href: "/teams", icon: TiGroupOutline },
   { title: "مسابقات", href: "/tournaments", icon: LuTrophy },
   { title: "اخبار", href: "/news", icon: LuNewspaper },
 ];
