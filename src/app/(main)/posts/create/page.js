@@ -5,7 +5,7 @@ import { auth } from "../../../../../auth";
 import PostForm from "../../../../components/posts/form/PostForm";
 import Container from "../../../../components/ui/Container";
 
-import { mockMyTeams } from "../../../../data/mockMyTeams";
+import { mockMyTeams } from "../../../../data/mockMyTemas";
 
 export const metadata = {
   title: "ثبت آگهی جدید | سیروانا",
