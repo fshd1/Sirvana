@@ -1,8 +1,8 @@
-import { LuTrophy, LuMedal } from "react-icons/lu";
+import { LuMedal, LuTrophy } from "react-icons/lu";
 
 import ProfilePanel from "../../profile/ProfilePanel";
 
-import { formatTournamentPrice } from "../../../components/utils/tournament";
+import { formatTournamentPrice } from "../../../utils/tournament";
 
 const medalStyles = {
   1: "bg-amber-500/10 text-amber-500 border-amber-500/30",

@@ -1,4 +1,4 @@
-import { LuInfo, LuCalendarDays, LuSwords, LuCoins } from "react-icons/lu";
+import { LuCalendarDays, LuCoins, LuInfo, LuSwords } from "react-icons/lu";
 
 import ProfilePanel from "../../profile/ProfilePanel";
 
@@ -7,7 +7,7 @@ import { TOURNAMENT_FORMATS } from "../../../constants/tournaments";
 import {
   formatTournamentDate,
   formatTournamentPrice,
-} from "../../../components/utils/tournament";
+} from "../../../utils/tournament";
 
 function TournamentOverview({ tournament, details }) {
   const format = TOURNAMENT_FORMATS.find(

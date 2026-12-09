@@ -3,9 +3,9 @@ import Link from "next/link";
 
 import {
   LuArrowRight,
+  LuCalendarDays,
   LuTrophy,
   LuUsers,
-  LuCalendarDays,
   LuWifi,
 } from "react-icons/lu";
 
@@ -16,7 +16,7 @@ import { TOURNAMENT_STATUS_CONFIG } from "../../../constants/tournaments";
 import {
   formatTournamentDate,
   formatTournamentPrice,
-} from "../../../components/utils/tournament";
+} from "../../../utils/tournament";
 
 function TournamentDetailsHeader({ tournament }) {
   const status = TOURNAMENT_STATUS_CONFIG[tournament.status];

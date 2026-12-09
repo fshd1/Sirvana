@@ -1,21 +1,21 @@
 import Link from "next/link";
 
 import {
-  LuTrophy,
-  LuUsers,
+  LuArrowLeft,
   LuCalendarDays,
   LuCoins,
   LuInfo,
-  LuArrowLeft,
+  LuTrophy,
+  LuUsers,
 } from "react-icons/lu";
 
 import TournamentCountdown from "../TournamentCountdown";
 
 import {
+  canRegisterTournament,
   formatTournamentDate,
   formatTournamentPrice,
-  canRegisterTournament,
-} from "../../../components/utils/tournament";
+} from "../../../utils/tournament";
 
 function TournamentRegistration({ tournament }) {
   const remainingTeams = Math.max(

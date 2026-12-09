@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { LuClock, LuUserRound } from "react-icons/lu";
-import { formatRelativeTime } from "../utils/FormatRelativeTime";
+import { formatRelativeTime } from "../../utils/FormatRelativeTime";
 
 const postTypes = {
   LFT: {

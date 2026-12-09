@@ -1,6 +1,6 @@
-import { formatRelativeTime } from "../utils/FormatRelativeTime";
 import Image from "next/image";
 import { LuClock } from "react-icons/lu";
+import { formatRelativeTime } from "../../utils/FormatRelativeTime";
 
 function LatestNewsCard({ news, now }) {
   const { title, description, image, createdAt } = news;
