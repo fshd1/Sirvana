@@ -1,13 +1,8 @@
-import { mockTournaments } from "./mockTournaments";
 import { mockTeams } from "./mockTeams";
 import { mockTournamentRegistrations } from "./mockTournamentRegistrations";
+import { mockTournaments } from "./mockTournaments";
 
 const organizedTournamentIds = ["1", "6"];
-
-const pendingRequests = {
-  1: 4,
-  6: 2,
-};
 
 export const mockMyOrganizedTournaments = mockTournaments
   .filter((tournament) =>
@@ -15,7 +10,11 @@ export const mockMyOrganizedTournaments = mockTournaments
   )
   .map((tournament) => ({
     ...tournament,
-    pendingRequests: pendingRequests[String(tournament.id)] ?? 0,
+    pendingRequests: mockTournamentRegistrations.filter(
+      (registration) =>
+        String(registration.tournamentId) === String(tournament.id) &&
+        registration.status === "pending",
+    ).length,
   }));
 
 const myTeamIds = ["1", "3", "5"];

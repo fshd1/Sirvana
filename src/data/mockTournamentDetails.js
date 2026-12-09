@@ -18,7 +18,7 @@ export const mockTournamentDetails = {
       { position: 3, amount: 30000000 },
     ],
 
-    teamIds: ["1", "3", "5"],
+    teamIds: ["3", "5"],
 
     schedule: [
       {
