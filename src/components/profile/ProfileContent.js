@@ -3,7 +3,13 @@
 import Image from "next/image";
 import { useState } from "react";
 
-import { LuArrowLeft, LuClock, LuMegaphone, LuUsers } from "react-icons/lu";
+import {
+  LuArrowLeft,
+  LuClock,
+  LuMegaphone,
+  LuTrophy,
+  LuUsers,
+} from "react-icons/lu";
 
 import Container from "../ui/Container";
 
@@ -142,6 +148,32 @@ function ProfileContent({ initialProfile }) {
       hover:bg-primary-hover"
             >
               مدیریت آگهی‌ها
+              <LuArrowLeft className="size-5" />
+            </Link>
+          </section>
+        )}
+
+        {activeTab === "tournaments" && (
+          <section className="flex flex-col gap-5 rounded-2xl border border-border bg-surface p-5 sm:p-6">
+            <div className="flex items-center gap-4">
+              <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <LuTrophy className="size-7" />
+              </div>
+
+              <div className="flex flex-col gap-2">
+                <h2 className="text-base font-bold">تورنمنت‌های من</h2>
+
+                <p className="text-xs leading-7 text-muted">
+                  مدیریت مسابقات و مشاهده وضعیت ثبت‌نام تیم‌ها
+                </p>
+              </div>
+            </div>
+
+            <Link
+              href="/profile/tournaments"
+              className="flex min-h-12 w-fit items-center justify-center gap-3 rounded-xl bg-primary px-5 text-sm font-bold text-primary-foreground hover:bg-primary-hover"
+            >
+              مدیریت تورنمنت‌های من
               <LuArrowLeft className="size-5" />
             </Link>
           </section>

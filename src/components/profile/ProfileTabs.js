@@ -1,6 +1,12 @@
 "use client";
 
-import { LuClock, LuMegaphone, LuUserRound, LuUsers } from "react-icons/lu";
+import {
+  LuClock,
+  LuMegaphone,
+  LuTrophy,
+  LuUserRound,
+  LuUsers,
+} from "react-icons/lu";
 
 const tabs = [
   {
@@ -22,6 +28,11 @@ const tabs = [
     id: "activities",
     title: "فعالیت‌ها",
     icon: LuClock,
+  },
+  {
+    id: "tournaments",
+    title: "تورنمنت‌ها",
+    icon: LuTrophy,
   },
 ];
 
