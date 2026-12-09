@@ -5,24 +5,24 @@ import { useState } from "react";
 import Link from "next/link";
 
 import {
-  LuTrophy,
   LuArrowRight,
-  LuSave,
-  LuSend,
   LuCircleAlert,
   LuCircleCheck,
   LuInfo,
+  LuSave,
+  LuSend,
+  LuTrophy,
 } from "react-icons/lu";
 
 import Button from "../../ui/Button";
 
-import TournamentFormImage from "./TournamentFormImage";
 import TournamentBasicInformation from "./TournamentBasicInformation";
-import TournamentSettings from "./TournamentSettings";
 import TournamentDates from "./TournamentDates";
+import TournamentFormImage from "./TournamentFormImage";
+import TournamentFormPreview from "./TournamentFormPreview";
 import TournamentPrizeSettings from "./TournamentPrizeSettings";
 import TournamentRulesEditor from "./TournamentRulesEditor";
-import TournamentFormPreview from "./TournamentFormPreview";
+import TournamentSettings from "./TournamentSettings";
 
 import { DEFAULT_TOURNAMENT_FORM } from "../../../constants/tournamentForm";
 
@@ -114,7 +114,7 @@ function TournamentForm({
         `${values.registrationDeadline}+03:30`,
       ).toISOString(),
       prizePool: Number(values.prizePool),
-      entryFee: 0,
+      entryFee: isEdit ? values.entryFee : 0,
       prizes: values.prizes.map((prize) => ({
         position: prize.position,
         amount: Number(prize.amount),
@@ -126,7 +126,7 @@ function TournamentForm({
 
     setMessage(
       isEdit
-        ? "ویرایش آزمایشی تورنمنت موفق بود."
+        ? "ویرایش آزمایشی تورنمنت موفق بود. تغییرات هنوز در دیتابیس ذخیره نشده‌اند."
         : "فرایند ساخت تورنمنت آزمایشی موفق بود. اطلاعات هنوز در دیتابیس ذخیره نشده‌اند.",
     );
   }
