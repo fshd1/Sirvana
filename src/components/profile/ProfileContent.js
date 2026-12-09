@@ -16,11 +16,6 @@ import Link from "next/link";
 import ProfileOverview from "./ProfileOverview";
 
 const emptyStates = {
-  teams: {
-    icon: LuUsers,
-    title: "تیم‌های من",
-    description: "هنوز عضو تیمی نیستید.",
-  },
   activities: {
     icon: LuClock,
     title: "فعالیت‌های اخیر",
@@ -86,8 +81,30 @@ function ProfileContent({ initialProfile }) {
 
         {activeTab === "overview" && <ProfileOverview profile={profile} />}
 
-        {(activeTab === "teams" || activeTab === "activities") && (
-          <ProfileEmptyState tab={activeTab} />
+        {activeTab === "activities" && <ProfileEmptyState tab={activeTab} />}
+
+        {activeTab === "teams" && (
+          <section className="flex min-h-72 flex-col items-center justify-center gap-5 rounded-2xl border border-border bg-surface p-6 text-center">
+            <div className="flex size-20 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+              <LuUsers className="size-10" />
+            </div>
+
+            <h2 className="text-lg font-bold">مدیریت تیم‌های من</h2>
+
+            <p className="max-w-md text-sm leading-8 text-muted">
+              تیم‌هایی که مالک یا عضو آن‌ها هستید را مشاهده کنید و فعالیت‌های
+              تیمی خود را مدیریت کنید.
+            </p>
+
+            <Link
+              href="/profile/teams"
+              prefetch={false}
+              className="flex h-12 items-center justify-center gap-3 rounded-xl bg-primary px-6 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary-hover"
+            >
+              مشاهده تیم‌های من
+              <LuArrowLeft className="size-5" />
+            </Link>
+          </section>
         )}
 
         {activeTab === "posts" && (
